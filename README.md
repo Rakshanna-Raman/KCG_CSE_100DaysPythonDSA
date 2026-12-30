@@ -57,8 +57,5 @@ Course RoadMap
 1. Day 1
 2. Day 2
 3. Day 3
-4. Python foundations
-5. Collections
-6. DataProcessing
-7. OOPS
+Then follow week 1 to 12
    
